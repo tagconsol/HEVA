@@ -1,0 +1,82 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Abstract molecular network with blue and teal highlights",
+      "imageUrl": "https://picsum.photos/seed/heva1/1920/1080",
+      "imageHint": "molecular network"
+    },
+    {
+      "id": "labs",
+      "description": "AI and data visualization screens",
+      "imageUrl": "https://picsum.photos/seed/heva2/800/600",
+      "imageHint": "artificial intelligence"
+    },
+    {
+      "id": "evidence",
+      "description": "Clinical researchers analyzing data",
+      "imageUrl": "https://picsum.photos/seed/heva3/800/600",
+      "imageHint": "clinical data"
+    },
+    {
+      "id": "comms",
+      "description": "Professional scientific writing and publication layout",
+      "imageUrl": "https://picsum.photos/seed/heva4/800/600",
+      "imageHint": "medical writing"
+    },
+    {
+      "id": "advisory",
+      "description": "High-level board meeting for medical strategy",
+      "imageUrl": "https://picsum.photos/seed/heva5/800/600",
+      "imageHint": "strategic consulting"
+    },
+    {
+      "id": "pharma",
+      "description": "Sophisticated pharmaceutical laboratory with teal lighting",
+      "imageUrl": "https://picsum.photos/seed/pharma88/800/1000",
+      "imageHint": "pharmaceutical research"
+    },
+    {
+      "id": "biotech",
+      "description": "Modern biotechnology research and DNA sequencing lab",
+      "imageUrl": "https://picsum.photos/seed/biotech22/800/1000",
+      "imageHint": "biotech lab"
+    },
+    {
+      "id": "medtech",
+      "description": "High-tech medical devices and diagnostic technology",
+      "imageUrl": "https://picsum.photos/seed/medtech44/800/1000",
+      "imageHint": "medical technology"
+    },
+    {
+      "id": "policy",
+      "description": "Global healthcare policy and strategic meeting",
+      "imageUrl": "https://picsum.photos/seed/policy55/800/1000",
+      "imageHint": "healthcare strategy"
+    },
+    {
+      "id": "academic",
+      "description": "Advanced scientific collaboration in a research university",
+      "imageUrl": "https://picsum.photos/seed/academic77/800/1000",
+      "imageHint": "scientific research"
+    },
+    {
+      "id": "about-hero",
+      "description": "Modern scientific office with global map",
+      "imageUrl": "https://picsum.photos/seed/abouthero/1920/1080",
+      "imageHint": "modern office"
+    },
+    {
+      "id": "vision",
+      "description": "Futuristic medical visualization",
+      "imageUrl": "https://picsum.photos/seed/vision7/1200/800",
+      "imageHint": "healthcare innovation"
+    },
+    {
+      "id": "mission",
+      "description": "Data scientists collaborating on healthcare solution",
+      "imageUrl": "https://picsum.photos/seed/mission9/1200/800",
+      "imageHint": "data analysis"
+    }
+  ]
+}
